@@ -1,0 +1,19 @@
+1. Open "Command Prompt" as administrator: Win+R[cmd], Ctrl+Shift+Enter, Alt+Y
+
+2. Fire these commands one-by-one:
+   takeown /f "C:\ProgramData\Microsoft\Windows\SystemData" /r, y
+   icacls "C:\ProgramData\Microsoft\Windows\SystemData" /grant Everyone:F /t
+
+2. Navigate to: C:\ProgramData\Microsoft\Windows\SystemData\S-1-5-18\ReadOnly\LockScreen_Z
+
+   There will be many file like: "LockScreen___1024_0768_notdimmed.jpg"
+
+3. Goto: Settings > System > Display > Scale & layout
+
+   Check your pc resolution under "Display resolution"
+
+4. Rename the file with your pc resolution like "LockScreen___1920_1080_notdimmed-old.jpg"
+
+5. Now take any wallpaper according to your pc resolution and copy it into navigated folder and rename as existing file before like "LockScreen___1920_1080_notdimmed.jpg".
+
+4. Restart your pc.
