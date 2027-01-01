@@ -1,0 +1,30 @@
+import torch
+import torch.nn as nn
+
+d_model = 512
+vocab_size = 10
+max_sequence_length = 3
+========================
+
+
+
+
+Input embedding example
+------------------------
+d_model = 4
+vocab_size = 3
+max_sequence_length = 3
+
+sentence = "I am Abdul"
+token = ["I", "am", "Abdul"]
+s = {"I": 0, "am": 1, "Abdul": 2]
+
+I => 0 => [0.02, 0.73, 0.81, 0.09]
+am => 1 => [0.03, 0.51, 0.64, 0.67]
+Abdul => 2 => [0.34, 0.23, 0.43, 0.52]
+
+embedding = {
+             0: [0.02, 0.73, 0.81, 0.09],
+             1: [0.03, 0.51, 0.64, 0.67],
+             2: [0.34, 0.23, 0.43, 0.52]
+            }

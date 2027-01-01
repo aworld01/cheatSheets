@@ -1,0 +1,4 @@
+Jacket: L
+Shirt: L
+Paint: 34
+Shoes: 41

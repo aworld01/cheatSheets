@@ -1,0 +1,11 @@
+Workflow
+0:11:00-0:29:50
+
+Input Embedding
+0:29:51-
+
+Positional encoding
+-3:11:54
+
+MultiHead Attention (Self Attention)
+3:11:55-
