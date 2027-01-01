@@ -1,0 +1,22 @@
+
+1. Good evening [Sir/Madam]. I’m [Abdul Zoha] from Engineering.
+
+2. I’m here to check on the [lights / power outlet] issue you reported. May I come in and check it now?"
+
+3. Can you show me exactly what happens and when it started?
+
+4. I'm going to check the [bracker / outlet / light]. It should take about [x] minuts. Is it okay if I work here now?
+
+5. I've fixed it. Could you please confirm it's working for you?
+
+6. Thank you for your patience. If it happens again, please call the front desk and ask for maintenance. I'll log this so the next shift knows.
+
+
+If you can't fix it:
+--------------------
+I can't safely resolve this tonight. I'll inform the front desk now and we'll arrange room.
+
+
+If the guest is angry:
+----------------------
+I completely understand how frustrating this is, especially at this hour. Let me take a quick look right now so we can get you comfortable as soon as possible."
